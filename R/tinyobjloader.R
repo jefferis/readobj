@@ -16,7 +16,7 @@
 #'
 #' @name readobj-package
 #' @aliases readobj
-#' @useDynLib readobj
+#' @useDynLib readobj, .registration = TRUE
 #' @import Rcpp
 #' @seealso \code{\link{read.obj}}, \code{\link[rgl]{readOBJ}}
 NULL
