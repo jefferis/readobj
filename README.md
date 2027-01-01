@@ -1,6 +1,7 @@
 # readobj
 <!-- badges: start -->
-[![Travis-CI Build Status](https://travis-ci.org/jefferis/readobj.svg?branch=master)](https://travis-ci.org/jefferis/readobj)
+[![R-CMD-check](https://github.com/jefferis/readobj/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jefferis/readobj/actions/workflows/R-CMD-check.yaml)
+[![Codecov test coverage](https://codecov.io/gh/jefferis/readobj/branch/master/graph/badge.svg)](https://app.codecov.io/gh/jefferis/readobj)
 [![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/readobj)](https://cran.r-project.org/package=readobj)
 [![Downloads](http://cranlogs.r-pkg.org/badges/readobj?color=brightgreen)](https://www.r-pkg.org:443/pkg/readobj)
 <!-- badges: end -->
