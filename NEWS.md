@@ -1,3 +1,8 @@
+# readobj (development version)
+
+* Force native routines to be called via registered symbols (fixes R-devel check
+  NOTE).
+
 # readobj 0.4.1
 
 * fix problem with certain obj files that do not have materials now that 

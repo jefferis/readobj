@@ -5,6 +5,11 @@
 
 using namespace Rcpp;
 
+#ifdef RCPP_USE_GLOBAL_ROSTREAM
+Rcpp::Rostream<true>&  Rcpp::Rcout = Rcpp::Rcpp_cout_get();
+Rcpp::Rostream<false>& Rcpp::Rcerr = Rcpp::Rcpp_cerr_get();
+#endif
+
 // loadobj
 List loadobj(std::string thefile, std::string basepath, bool triangulate);
 RcppExport SEXP _readobj_loadobj(SEXP thefileSEXP, SEXP basepathSEXP, SEXP triangulateSEXP) {
@@ -24,7 +29,9 @@ static const R_CallMethodDef CallEntries[] = {
     {NULL, NULL, 0}
 };
 
+void force_symbols(DllInfo *dll);
 RcppExport void R_init_readobj(DllInfo *dll) {
     R_registerRoutines(dll, NULL, CallEntries, NULL, NULL);
     R_useDynamicSymbols(dll, FALSE);
+    force_symbols(dll);
 }
